@@ -1,0 +1,1996 @@
+{
+    "bancsPolicy": {
+      "proposal_number": "Q11250000033687",
+      "policy_number": "P11250000000392",
+      "product_name": "Galaxy Promise",
+      "refund_amount": "0",
+      "receipt_number": null,
+      "instrument_amount": null,
+      "tinyUrl": null,
+      "full_name": null,
+      "optCode": null,
+      "otpValidity": null,
+      "cheque_number": null,
+      "queryMailDate": null,
+      "queryDetailsFirst": null,
+      "queryDetailsSecond": null,
+      "pedDescFirst": null,
+      "pedDescSecond": null,
+      "pedDescThird": null,
+      "pedDescForth": null,
+      "instalmentAmount": null,
+      "dueDate": null,
+      "waiting_period_months": null,
+      "insuredPersonName": null,
+      "sourceCode": "TCS BaNCS",
+      "status": "05",
+      "substatus": "72",
+      "continuity_benefit": "No",
+      "policy_cancelled_date": null,
+      "policy_cancelled_reason": null,
+      "policy_cancelled_by": "Company Initiated",
+      "product_code": "GALHLTH",
+      "application_number_entry_1": "1234567",
+      "business_type": "New Business",
+      "existing_policy_number": null,
+      "previous_policy_expiry_date": null,
+      "quote_start_date": "09/09/2024",
+      "expected_policy_start_date": "09/09/2024",
+      "created_date_time": "09/09/2024 12:47:46",
+      "policy_effective_date": "09/09/2024",
+      "policy_start_time": "00:00:01",
+      "policy_expiry_date": "08/09/2025",
+      "policy_expiry_time": "23:59:59",
+      "previous_intimation_date": null,
+      "refund_date": null,
+      "refund_Approved_date": null,
+      "bank_rejected_date": null,
+      "uTR_number": null,
+      "previous_insurer_name": null,
+      "plan": "Gold",
+      "sub_plan": "Gold Plan",
+      "plan_code": "Gold",
+      "sub_plan_code": "Gold_Plan",
+      "policy_tenure": "1 Year",
+      "premium_frequency": "Single Premium",
+      "cover_type": "Individual",
+      "number_of_members": "1",
+      "if_state_of_the_proposer_is_kerala": null,
+      "inwarding_branch_code": "HO",
+      "inwarding_branch_name": null,
+      "policy_duration": "1",
+      "policy_duration_unit": "G",
+      "policy_net_premium": "0.0",
+      "net_prem_payment_status": "To be raised",
+      "cgst": null,
+      "sgst": null,
+      "utgst": null,
+      "igst": "1733.94",
+      "gst_registration_number": null,
+      "state_based_GSTIN": "",
+      "service_tax": "0",
+      "educational_cess": null,
+      "gst": "1733.94",
+      "stamp_duty": "0",
+      "total_gross_premium": "0.0",
+      "policy_level_base_currency": null,
+      "family_size": null,
+      "sum_insured": null,
+      "lead_id": null,
+      "shortfall_amount": "0.00",
+      "deficit_collection_amount": "0.00",
+      "rejection_reason": null,
+      "shortfall_due_date": null,
+      "next_premium_date": null,
+      "discount": "0.0",
+      "loading": "0.0",
+      "additional_premium": null,
+      "cross_sale_reference_number": null,
+      "cross_sale_plan_category": null,
+      "cross_sale_Applicable": null,
+      "number_of_combi_proposals": null,
+      "policy_issuing_office": null,
+      "policy_servicing_office": "HO",
+      "ped_name": null,
+      "previous_insurer_policy_number": null,
+      "total_ported_sum_insured": null,
+      "balance_waiting_period": null,
+      "type_of_coverage": "Individual",
+      "policy_issuance_date": "09/09/2024",
+      "policy_type": "Individual",
+      "basic_premium": "0.0",
+      "document_id": null,
+      "endorsement_amount": null,
+      "endorsement_refund": null,
+      "endorsement_tagged_amount": null,
+      "parentPolicyNumber": null,
+      "previousCertificateStartDate": null,
+      "geographicalScope": null,
+      "waitingPeriod": null,
+      "wether_employee_of_affiliate": null,
+      "postissuancedate": null,
+      "postissuancetime": null,
+      "affiliate_employee_ID": null,
+      "branch_details": [
+        {
+          "type_of_branch": "BO",
+          "branch_name": "HEAD OFFICE",
+          "branch_code": "HO",
+          "addressdetails": [
+            {
+              "address_line_1": "ACC~~43435~~",
+              "address_line_2": "~~~~~~~~",
+              "address_line_3": "1234",
+              "alternate_number": "",
+              "city": "Daman",
+              "contact_type": "Permanent",
+              "district_town": "",
+              "email_id": "chatterjee.bhaskar@gmail.com",
+              "emergency_contact_number": "",
+              "landline_number": "9988776655",
+              "pin_code": "396210",
+              "state": "WEST BENGAL",
+              "countryCode": "INDIA",
+              "std_code": "",
+              "whatsapp_number": "",
+              "mobile_number": " "
+            }
+          ]
+        }
+      ],
+      "proposer_details": {
+        "company": null,
+        "country_of_origin": "",
+        "country_of_residence": "",
+        "date_of_birth": "01/01/1980",
+        "employee_id": "",
+        "first_name": "Kalyan",
+        "full_name": "Kalyan K",
+        "gender": "Male",
+        "gst_registration_type": "",
+        "hni_customer": "No",
+        "id_number": "",
+        "id_type": "",
+        "last_name": "K",
+        "marital_status": "",
+        "middle_name": null,
+        "nationality": "Indian",
+        "occupation": "CASTING AGENT",
+        "pan_number": "",
+        "adhar_number": "",
+        "partner_customer_id": "",
+        "partner_customer_type": "",
+        "party_code": "PHI000452935",
+        "party_status": "",
+        "party_type": "",
+        "repository_name": "",
+        "sensitive_customer": "",
+        "series_number_of_gst": "",
+        "state": "",
+        "title": "Mr.",
+        "type_of_account": "",
+        "mailing_same_as_primary_address": "",
+        "educational_qualification": "",
+        "alternate_number": "",
+        "addressdetails": [
+          {
+            "address_line_1": "2-4",
+            "address_line_2": "Kellampalli",
+            "address_line_3": null,
+            "alternate_number": "",
+            "city": "Kanigiri",
+            "contact_type": "Permanent",
+            "district_town": "Prakasam",
+            "email_id": "chiranjeevipapineni62@gmail.com",
+            "emergency_contact_number": "8187893866",
+            "landline_number": null,
+            "pin_code": "523240",
+            "state": "ANDHRA PRADESH",
+            "countryCode": "INDIA",
+            "std_code": "",
+            "whatsapp_number": null,
+            "mobile_number": "8187893866"
+          }
+        ],
+        "iddetails": null
+      },
+      "autoDebit": {
+        "auto_debit_flag": "",
+        "remarks": "",
+        "mandate_type": "",
+        "registration_status": "",
+        "reason": "",
+        "payment_gateaway_name": "",
+        "order_id": "",
+        "pay_id": "",
+        "token_id": "",
+        "utility_code": "",
+        "umrn_number": "",
+        "mandate_category": "",
+        "expected_debit_date": "",
+        "debit_date": "",
+        "debit_amount": "",
+        "debit_status": "",
+        "debit_failure_reason": "",
+        "debit_frequency": "",
+        "customer_id": "",
+        "source_updated_by": ""
+      },
+      "payer_details": [
+        {
+          "payer_same_as_proposer": "Yes",
+          "ceo_club_advisor_customer": "",
+          "country_of_residence": "",
+          "date_of_birth": null,
+          "first_name": "Kalyan",
+          "full_name": "Kalyan K",
+          "gender": "Male",
+          "gst_registration_type": "",
+          "hni_customer": "No",
+          "id_number": "",
+          "id_type": "",
+          "last_name": "K",
+          "middle_name": null,
+          "nationality": "Indian",
+          "pan_number": "",
+          "party_code": "PHI000452935",
+          "party_status": "",
+          "party_type": "",
+          "priority_customer": "",
+          "priority_customer_remarks": "",
+          "relationship_with_proposer": "",
+          "sensitive_customer": "",
+          "series_number_of_gst": "",
+          "state": "",
+          "title": "Mr.",
+          "addressdetails": [
+            {
+              "address_line_1": "2-4",
+              "address_line_2": "Kellampalli",
+              "address_line_3": null,
+              "alternate_number": "",
+              "city": "8251",
+              "contact_type": "Permanent",
+              "district_town": null,
+              "email_id": "chiranjeevipapineni62@gmail.com",
+              "emergency_contact_number": "8187893866",
+              "landline_number": null,
+              "pin_code": "523240",
+              "state": "AP",
+              "countryCode": "IND",
+              "std_code": "",
+              "whatsapp_number": null,
+              "mobile_number": "8187893866"
+            },
+            {
+              "address_line_1": "2-4",
+              "address_line_2": "Kellampalli",
+              "address_line_3": null,
+              "alternate_number": "",
+              "city": "8251",
+              "contact_type": "Mailing/Communication",
+              "district_town": null,
+              "email_id": "chiranjeevipapineni62@gmail.com",
+              "emergency_contact_number": "8187893866",
+              "landline_number": null,
+              "pin_code": "523240",
+              "state": "AP",
+              "countryCode": "IND",
+              "std_code": "",
+              "whatsapp_number": null,
+              "mobile_number": "8187893866"
+            }
+          ],
+          "bankaccountdetails": [
+            {
+              "account_number": "1234567890",
+              "account_type": null,
+              "bank_name": "SBI",
+              "confirm_account_number": "1234567890",
+              "ifsc_code": "SBIN0021205",
+              "micr_code": null
+            }
+          ]
+        }
+      ],
+      "discount_and_loading": null,
+      "intermidiaryDetails": [
+        {
+          "aadhar_number": "",
+          "agent_validity_end_date": "",
+          "agent_validity_start_date": "",
+          "alternate_email": "",
+          "alternate_phone_number_1": "",
+          "alternate_phone_number_2": "",
+          "cancellation_date": "",
+          "channel_type": "",
+          "cheque_acceptance": "",
+          "city": "8678",
+          "claim_email": "",
+          "claim_mobile_number": "",
+          "commission_payable": "",
+          "date_of_birth": "10/08/1995",
+          "department": "",
+          "designation": "",
+          "district": null,
+          "educational_qualification": "",
+          "gender": "Male",
+          "gst_number": "",
+          "intermediary_address": "",
+          "intermed_bank_account_number": "",
+          "intermed_bank_account_type": "",
+          "intermed_bank_branch_code": "",
+          "intermed_bank_branch_name": "",
+          "intermed_bank_code": "",
+          "intermed_bank_ifsc_code": "",
+          "intermed_bank_micr_code": "",
+          "intermed_bank_name": "",
+          "intermed_branch_code": "",
+          "intermed_branch_name": "",
+          "intermed_classification": "",
+          "intermed_code": "GHID0000000002",
+          "intermed_mobile_number": "9841644169",
+          "intermed_name": "Vijay Mr.Vijay",
+          "intermed_status": "",
+          "irda_license_number": "",
+          "itermediary_email_id": "vasumathi.j@galaxyhealth.com",
+          "license_end_date": "",
+          "license_start_date": "",
+          "line_of_business": "",
+          "name_of_the_nominee": "",
+          "operation_email": "",
+          "operation_mobile_number": "",
+          "ops_zone": "",
+          "pan_number": "",
+          "parent_branch": "",
+          "parent_channel_type": "",
+          "parent_code": "",
+          "parent_name": "",
+          "payment_mode": "",
+          "pincode": "600035",
+          "relationship_with_nominee": "",
+          "revocation_date": "",
+          "sales_manager_code": "",
+          "sales_manager_mobile_number": "",
+          "sales_manager_email_id": "",
+          "sales_manager_name": "",
+          "sales_manager_status": "",
+          "sales_zone": "",
+          "state": "TN",
+          "suspension_date": "",
+          "tie_up": "",
+          "tie_up_code": "",
+          "tie_up_name": "",
+          "title": "Mr.",
+          "transaction_type": ""
+        }
+      ],
+      "paymentdetails": [],
+      "members": [
+        {
+          "address_line_1": "2-4",
+          "member_id": "PHI000452935",
+          "policy_risk_id": "",
+          "member_status": "Cancelled",
+          "member_substatus": "",
+          "member_inception_date": "09/09/2024",
+          "member_expiry_date": "08/09/2025",
+          "member_first_inception_date": "09/09/2024",
+          "member_cancellation_date": "",
+          "title": "Mr.",
+          "first_name": "Kalyan",
+          "middle_name": null,
+          "last_name": "K",
+          "full_name": "Kalyan K",
+          "gender": "Male",
+          "date_of_birth": "01/01/1980",
+          "age": "44",
+          "id_type": "",
+          "id_number": "",
+          "relationship_with_proposer": "Self",
+          "mobile_number": "",
+          "alternate_number": "",
+          "emergency_contact_number": "",
+          "whatsapp_number": "",
+          "email_id": "chiranjeevipapineni62@gmail.com",
+          "height_ft": "5",
+          "height_cms": "170",
+          "weight_kg": "67",
+          "bmi": "23.18",
+          "health_card_number": "240113261665",
+          "nationality": "Indian",
+          "country_of_residence": "",
+          "country_of_origin": "",
+          "occupation": "",
+          "designation": "",
+          "sum_insured": "1000000",
+          "blood_group": "",
+          "deductible_amount": "",
+          "room_category": "",
+          "is_chronic_disease": "No",
+          "sub_chronic_disease": "",
+          "chronic_disease_description": "",
+          "politically_exposed_person": "",
+          "remarks": "",
+          "reason_master_remarks": "",
+          "manual_underwriting": "",
+          "priority_customer_remarks": "",
+          "cumulative_bonus_earned": "",
+          "cumulative_bonus_percentage": "",
+          "total_cumulative_bonus": "",
+          "enhanced_sum_insured": "0",
+          "is_member_address_same_as_that_of_proposer": "Yes",
+          "address_line_2": "Kellampalli",
+          "address_line_3": "",
+          "pin_code": "523240",
+          "city": "Kanigiri",
+          "district_town": "Prakasam",
+          "state": "ANDHRA PRADESH",
+          "zone": "Zone C",
+          "opted_zone": "Zone C",
+          "member_premium": "9633.0",
+          "member_loading": "",
+          "rejection_reason": "",
+          "rejection_reasons": "",
+          "loading_reason": "",
+          "cancellation_reason": "",
+          "referral_reason": "",
+          "reason": "",
+          "deferment_Reasons": "",
+          "durationOfDeferment": "",
+          "uwCommentsForDefermentLetter": "",
+          "risk_class": "",
+          "discount_and_loading": null,
+          "required_document": null,
+          "received_document": null,
+          "annual_income": "",
+          "nature_of_duty": "",
+          "ppn_discount": "",
+          "healthworker": "",
+          "existing_insurance_details_with_other_company": null,
+          "portabilityDetails": null,
+          "pEDDetails": null,
+          "covers": [
+            {
+              "cover_code": "WLI",
+              "cover_expiry_date": "08/09/2025",
+              "cover_name": "Welness Benefit",
+              "cover_premium": "0.0",
+              "cover_premium_before_tax": "",
+              "cover_start_date": "09/09/2024",
+              "mandatory_optional": "Y",
+              "policy_Risk_Cover_Id": "",
+              "coverProperty": [
+                {
+                  "name": "Premium",
+                  "value": "0.00"
+                },
+                {
+                  "name": "Cover Limit Type",
+                  "value": "Upto SI"
+                },
+                {
+                  "name": "Cover Premium in Base Currency",
+                  "value": "0.00"
+                },
+                {
+                  "name": "Cover Premium",
+                  "value": "0.00"
+                },
+                {
+                  "name": "Mandatory/Optional",
+                  "value": "Mandatory"
+                },
+                {
+                  "name": "Medical Cover Groups",
+                  "value": "Standard"
+                },
+                {
+                  "name": "Cover Premium in Transaction Currency",
+                  "value": "0.00"
+                }
+              ]
+            },
+            {
+              "cover_code": "IPTT",
+              "cover_expiry_date": "08/09/2025",
+              "cover_name": "In-Patient Hospitalisation",
+              "cover_premium": "11367.0",
+              "cover_premium_before_tax": "",
+              "cover_start_date": "09/09/2024",
+              "mandatory_optional": "Y",
+              "policy_Risk_Cover_Id": "",
+              "coverProperty": [
+                {
+                  "name": "Cover Code",
+                  "value": "IPTT"
+                },
+                {
+                  "name": "Premium",
+                  "value": "9633.00"
+                },
+                {
+                  "name": "Cover Limit Type",
+                  "value": "Upto SI"
+                },
+                {
+                  "name": "Cover Premium in Base Currency",
+                  "value": "9633.00"
+                },
+                {
+                  "name": "Plan Code",
+                  "value": "Gold"
+                },
+                {
+                  "name": "Cover Premium",
+                  "value": "9633.00"
+                },
+                {
+                  "name": "Mandatory/Optional",
+                  "value": "Mandatory"
+                },
+                {
+                  "name": "Medical Cover Groups",
+                  "value": "Standard"
+                },
+                {
+                  "name": "Cover Description",
+                  "value": "In-Patient Hospitalisation"
+                },
+                {
+                  "name": "Cover Premium in Transaction Currency",
+                  "value": "9633.00"
+                }
+              ]
+            },
+            {
+              "cover_code": "AHCH",
+              "cover_expiry_date": "08/09/2025",
+              "cover_name": "Annual Health Check Up",
+              "cover_premium": "0.0",
+              "cover_premium_before_tax": "",
+              "cover_start_date": "09/09/2024",
+              "mandatory_optional": "Y",
+              "policy_Risk_Cover_Id": "",
+              "coverProperty": [
+                {
+                  "name": "Cover Code",
+                  "value": "AHCH"
+                },
+                {
+                  "name": "Premium",
+                  "value": "0.00"
+                },
+                {
+                  "name": "Cover Limit Type",
+                  "value": "Fixed"
+                },
+                {
+                  "name": "Cover Premium in Base Currency",
+                  "value": "0.00"
+                },
+                {
+                  "name": "Plan Code",
+                  "value": "Gold"
+                },
+                {
+                  "name": "Cover Premium",
+                  "value": "0.00"
+                },
+                {
+                  "name": "Mandatory/Optional",
+                  "value": "Mandatory"
+                },
+                {
+                  "name": "Medical Cover Groups",
+                  "value": "Standard"
+                },
+                {
+                  "name": "Cover Description",
+                  "value": "Annual Health Check Up"
+                },
+                {
+                  "name": "Cover Premium in Transaction Currency",
+                  "value": "0.00"
+                }
+              ]
+            },
+            {
+              "cover_code": "AIRW",
+              "cover_expiry_date": "08/09/2025",
+              "cover_name": "Air Ambulance",
+              "cover_premium": "0.0",
+              "cover_premium_before_tax": "",
+              "cover_start_date": "09/09/2024",
+              "mandatory_optional": "Y",
+              "policy_Risk_Cover_Id": "",
+              "coverProperty": [
+                {
+                  "name": "Cover Code",
+                  "value": "AIRW"
+                },
+                {
+                  "name": "Premium",
+                  "value": "0.00"
+                },
+                {
+                  "name": "Cover Limit Percentage",
+                  "value": "10"
+                },
+                {
+                  "name": "Cover Limit Type",
+                  "value": "Fixed"
+                },
+                {
+                  "name": "Cover Limit Fixed Value",
+                  "value": "250000.00"
+                },
+                {
+                  "name": "Cover Premium in Base Currency",
+                  "value": "0.00"
+                },
+                {
+                  "name": "Plan Code",
+                  "value": "Gold"
+                },
+                {
+                  "name": "Cover Premium",
+                  "value": "0.00"
+                },
+                {
+                  "name": "Mandatory/Optional",
+                  "value": "Mandatory"
+                },
+                {
+                  "name": "Medical Cover Groups",
+                  "value": "Standard"
+                },
+                {
+                  "name": "Cover Description",
+                  "value": "Air Ambulance"
+                },
+                {
+                  "name": "Cover Premium in Transaction Currency",
+                  "value": "0.00"
+                }
+              ]
+            },
+            {
+              "cover_code": "ASRA",
+              "cover_expiry_date": "08/09/2025",
+              "cover_name": "Additional Sum Insured For Road Traffic Accident (Rta)",
+              "cover_premium": "0.0",
+              "cover_premium_before_tax": "",
+              "cover_start_date": "09/09/2024",
+              "mandatory_optional": "Y",
+              "policy_Risk_Cover_Id": "",
+              "coverProperty": [
+                {
+                  "name": "Cover Code",
+                  "value": "ASRA"
+                },
+                {
+                  "name": "Premium",
+                  "value": "0.00"
+                },
+                {
+                  "name": "Cover Limit Type",
+                  "value": "Over and above SI"
+                },
+                {
+                  "name": "Cover Limit Fixed Value",
+                  "value": "750000.00"
+                },
+                {
+                  "name": "Cover Premium in Base Currency",
+                  "value": "0.00"
+                },
+                {
+                  "name": "Plan Code",
+                  "value": "Gold"
+                },
+                {
+                  "name": "Cover Premium",
+                  "value": "0.00"
+                },
+                {
+                  "name": "Mandatory/Optional",
+                  "value": "Mandatory"
+                },
+                {
+                  "name": "Medical Cover Groups",
+                  "value": "Standard"
+                },
+                {
+                  "name": "Cover Description",
+                  "value": "Additional Sum Insured For Road Traffic Accident (Rta)"
+                },
+                {
+                  "name": "Cover Premium in Transaction Currency",
+                  "value": "0.00"
+                }
+              ]
+            },
+            {
+              "cover_code": "ASRT",
+              "cover_expiry_date": "08/09/2025",
+              "cover_name": "Assisted Reproduction Treatment",
+              "cover_premium": "0.0",
+              "cover_premium_before_tax": "",
+              "cover_start_date": "09/09/2024",
+              "mandatory_optional": "Y",
+              "policy_Risk_Cover_Id": "",
+              "coverProperty": [
+                {
+                  "name": "Cover Code",
+                  "value": "ASRT"
+                },
+                {
+                  "name": "Premium",
+                  "value": "0.00"
+                },
+                {
+                  "name": "Cover Limit Type",
+                  "value": "Fixed"
+                },
+                {
+                  "name": "Cover Premium in Base Currency",
+                  "value": "0.00"
+                },
+                {
+                  "name": "Plan Code",
+                  "value": "Gold"
+                },
+                {
+                  "name": "Cover Premium",
+                  "value": "0.00"
+                },
+                {
+                  "name": "Mandatory/Optional",
+                  "value": "Mandatory"
+                },
+                {
+                  "name": "Medical Cover Groups",
+                  "value": "Standard"
+                },
+                {
+                  "name": "Cover Description",
+                  "value": "Assisted Reproduction Treatment"
+                },
+                {
+                  "name": "Cover Premium in Transaction Currency",
+                  "value": "0.00"
+                }
+              ]
+            },
+            {
+              "cover_code": "AYSH",
+              "cover_expiry_date": "08/09/2025",
+              "cover_name": "Ayush",
+              "cover_premium": "0.0",
+              "cover_premium_before_tax": "",
+              "cover_start_date": "09/09/2024",
+              "mandatory_optional": "Y",
+              "policy_Risk_Cover_Id": "",
+              "coverProperty": [
+                {
+                  "name": "Cover Code",
+                  "value": "AYSH"
+                },
+                {
+                  "name": "Premium",
+                  "value": "0.00"
+                },
+                {
+                  "name": "Cover Limit Type",
+                  "value": "Sub limits"
+                },
+                {
+                  "name": "Cover Premium in Base Currency",
+                  "value": "0.00"
+                },
+                {
+                  "name": "Plan Code",
+                  "value": "Gold"
+                },
+                {
+                  "name": "Cover Premium",
+                  "value": "0.00"
+                },
+                {
+                  "name": "Mandatory/Optional",
+                  "value": "Mandatory"
+                },
+                {
+                  "name": "Medical Cover Groups",
+                  "value": "Standard"
+                },
+                {
+                  "name": "Cover Description",
+                  "value": "Ayush"
+                },
+                {
+                  "name": "Cover Premium in Transaction Currency",
+                  "value": "0.00"
+                }
+              ]
+            },
+            {
+              "cover_code": "BATS",
+              "cover_expiry_date": "08/09/2025",
+              "cover_name": "Bariatric Surgery",
+              "cover_premium": "0.0",
+              "cover_premium_before_tax": "",
+              "cover_start_date": "09/09/2024",
+              "mandatory_optional": "Y",
+              "policy_Risk_Cover_Id": "",
+              "coverProperty": [
+                {
+                  "name": "Cover Code",
+                  "value": "BATS"
+                },
+                {
+                  "name": "Premium",
+                  "value": "0.00"
+                },
+                {
+                  "name": "Cover Limit Type",
+                  "value": "Fixed"
+                },
+                {
+                  "name": "Cover Premium in Base Currency",
+                  "value": "0.00"
+                },
+                {
+                  "name": "Plan Code",
+                  "value": "Gold"
+                },
+                {
+                  "name": "Cover Premium",
+                  "value": "0.00"
+                },
+                {
+                  "name": "Mandatory/Optional",
+                  "value": "Mandatory"
+                },
+                {
+                  "name": "Medical Cover Groups",
+                  "value": "Standard"
+                },
+                {
+                  "name": "Cover Description",
+                  "value": "Bariatric Surgery"
+                },
+                {
+                  "name": "Cover Premium in Transaction Currency",
+                  "value": "0.00"
+                }
+              ]
+            },
+            {
+              "cover_code": "COTR",
+              "cover_expiry_date": "08/09/2025",
+              "cover_name": "Compassionate Travel",
+              "cover_premium": "0.0",
+              "cover_premium_before_tax": "",
+              "cover_start_date": "09/09/2024",
+              "mandatory_optional": "Y",
+              "policy_Risk_Cover_Id": "",
+              "coverProperty": [
+                {
+                  "name": "Cover Code",
+                  "value": "COTR"
+                },
+                {
+                  "name": "Premium",
+                  "value": "0.00"
+                },
+                {
+                  "name": "Cover Limit Type",
+                  "value": "Fixed"
+                },
+                {
+                  "name": "Cover Limit Fixed Value",
+                  "value": "5000.00"
+                },
+                {
+                  "name": "Cover Premium in Base Currency",
+                  "value": "0.00"
+                },
+                {
+                  "name": "Plan Code",
+                  "value": "Gold"
+                },
+                {
+                  "name": "Cover Premium",
+                  "value": "0.00"
+                },
+                {
+                  "name": "Mandatory/Optional",
+                  "value": "Mandatory"
+                },
+                {
+                  "name": "Medical Cover Groups",
+                  "value": "Standard"
+                },
+                {
+                  "name": "Cover Description",
+                  "value": "Compassionate Travel"
+                },
+                {
+                  "name": "Cover Premium in Transaction Currency",
+                  "value": "0.00"
+                }
+              ]
+            },
+            {
+              "cover_code": "DCPS",
+              "cover_expiry_date": "08/09/2025",
+              "cover_name": "Day Care Procedures",
+              "cover_premium": "0.0",
+              "cover_premium_before_tax": "",
+              "cover_start_date": "09/09/2024",
+              "mandatory_optional": "Y",
+              "policy_Risk_Cover_Id": "",
+              "coverProperty": [
+                {
+                  "name": "Cover Code",
+                  "value": "DCPS"
+                },
+                {
+                  "name": "Premium",
+                  "value": "0.00"
+                },
+                {
+                  "name": "Cover Limit Type",
+                  "value": "Upto SI"
+                },
+                {
+                  "name": "Cover Premium in Base Currency",
+                  "value": "0.00"
+                },
+                {
+                  "name": "Plan Code",
+                  "value": "Gold"
+                },
+                {
+                  "name": "Cover Premium",
+                  "value": "0.00"
+                },
+                {
+                  "name": "Mandatory/Optional",
+                  "value": "Mandatory"
+                },
+                {
+                  "name": "Medical Cover Groups",
+                  "value": "Standard"
+                },
+                {
+                  "name": "Cover Description",
+                  "value": "Day Care Procedures"
+                },
+                {
+                  "name": "Cover Premium in Transaction Currency",
+                  "value": "0.00"
+                }
+              ]
+            },
+            {
+              "cover_code": "DOTR",
+              "cover_expiry_date": "08/09/2025",
+              "cover_name": "Domicilary Treatment",
+              "cover_premium": "0.0",
+              "cover_premium_before_tax": "",
+              "cover_start_date": "09/09/2024",
+              "mandatory_optional": "Y",
+              "policy_Risk_Cover_Id": "",
+              "coverProperty": [
+                {
+                  "name": "Cover Code",
+                  "value": "DOTR"
+                },
+                {
+                  "name": "Premium",
+                  "value": "0.00"
+                },
+                {
+                  "name": "Cover Limit Type",
+                  "value": "Upto SI"
+                },
+                {
+                  "name": "Cover Premium in Base Currency",
+                  "value": "0.00"
+                },
+                {
+                  "name": "Plan Code",
+                  "value": "Gold"
+                },
+                {
+                  "name": "Cover Premium",
+                  "value": "0.00"
+                },
+                {
+                  "name": "Mandatory/Optional",
+                  "value": "Mandatory"
+                },
+                {
+                  "name": "Medical Cover Groups",
+                  "value": "Standard"
+                },
+                {
+                  "name": "Cover Description",
+                  "value": "Domicilary Treatment"
+                },
+                {
+                  "name": "Cover Premium in Transaction Currency",
+                  "value": "0.00"
+                }
+              ]
+            },
+            {
+              "cover_code": "EDME",
+              "cover_expiry_date": "08/09/2025",
+              "cover_name": "Emergency Domestic Medical Evacuation",
+              "cover_premium": "0.0",
+              "cover_premium_before_tax": "",
+              "cover_start_date": "09/09/2024",
+              "mandatory_optional": "Y",
+              "policy_Risk_Cover_Id": "",
+              "coverProperty": [
+                {
+                  "name": "Cover Code",
+                  "value": "EDME"
+                },
+                {
+                  "name": "Premium",
+                  "value": "0.00"
+                },
+                {
+                  "name": "Cover Limit Type",
+                  "value": "Fixed"
+                },
+                {
+                  "name": "Cover Premium in Base Currency",
+                  "value": "0.00"
+                },
+                {
+                  "name": "Plan Code",
+                  "value": "Gold"
+                },
+                {
+                  "name": "Cover Premium",
+                  "value": "0.00"
+                },
+                {
+                  "name": "Mandatory/Optional",
+                  "value": "Mandatory"
+                },
+                {
+                  "name": "Medical Cover Groups",
+                  "value": "Standard"
+                },
+                {
+                  "name": "Cover Description",
+                  "value": "Emergency Domestic Medical Evacuation"
+                },
+                {
+                  "name": "Cover Premium in Transaction Currency",
+                  "value": "0.00"
+                }
+              ]
+            },
+            {
+              "cover_code": "ERAC",
+              "cover_expiry_date": "08/09/2025",
+              "cover_name": "Road Ambulance",
+              "cover_premium": "0.0",
+              "cover_premium_before_tax": "",
+              "cover_start_date": "09/09/2024",
+              "mandatory_optional": "Y",
+              "policy_Risk_Cover_Id": "",
+              "coverProperty": [
+                {
+                  "name": "Cover Code",
+                  "value": "ERAC"
+                },
+                {
+                  "name": "Premium",
+                  "value": "0.00"
+                },
+                {
+                  "name": "Cover Limit Type",
+                  "value": "Fixed"
+                },
+                {
+                  "name": "Cover Limit Fixed Value",
+                  "value": "5000.00"
+                },
+                {
+                  "name": "Cover Premium in Base Currency",
+                  "value": "0.00"
+                },
+                {
+                  "name": "Plan Code",
+                  "value": "Gold"
+                },
+                {
+                  "name": "Cover Premium",
+                  "value": "0.00"
+                },
+                {
+                  "name": "Mandatory/Optional",
+                  "value": "Mandatory"
+                },
+                {
+                  "name": "Medical Cover Groups",
+                  "value": "Standard"
+                },
+                {
+                  "name": "Cover Description",
+                  "value": "Road Ambulance"
+                },
+                {
+                  "name": "Cover Premium in Transaction Currency",
+                  "value": "0.00"
+                }
+              ]
+            },
+            {
+              "cover_code": "HOCA",
+              "cover_expiry_date": "08/09/2025",
+              "cover_name": "Hospice Care",
+              "cover_premium": "0.0",
+              "cover_premium_before_tax": "",
+              "cover_start_date": "09/09/2024",
+              "mandatory_optional": "Y",
+              "policy_Risk_Cover_Id": "",
+              "coverProperty": [
+                {
+                  "name": "Cover Code",
+                  "value": "HOCA"
+                },
+                {
+                  "name": "Premium",
+                  "value": "0.00"
+                },
+                {
+                  "name": "Cover Limit Percentage",
+                  "value": "10"
+                },
+                {
+                  "name": "Cover Limit Type",
+                  "value": "Upto SI"
+                },
+                {
+                  "name": "Cover Premium in Base Currency",
+                  "value": "0.00"
+                },
+                {
+                  "name": "Plan Code",
+                  "value": "Gold"
+                },
+                {
+                  "name": "Cover Premium",
+                  "value": "0.00"
+                },
+                {
+                  "name": "Mandatory/Optional",
+                  "value": "Mandatory"
+                },
+                {
+                  "name": "Medical Cover Groups",
+                  "value": "Standard"
+                },
+                {
+                  "name": "Cover Description",
+                  "value": "Hospice Care"
+                },
+                {
+                  "name": "Cover Premium in Transaction Currency",
+                  "value": "0.00"
+                }
+              ]
+            },
+            {
+              "cover_code": "MISCAD",
+              "cover_expiry_date": "08/09/2025",
+              "cover_name": "Miscarriage due to Accident",
+              "cover_premium": "0.0",
+              "cover_premium_before_tax": "",
+              "cover_start_date": "09/09/2024",
+              "mandatory_optional": "Y",
+              "policy_Risk_Cover_Id": "",
+              "coverProperty": [
+                {
+                  "name": "Cover Code",
+                  "value": "MISCAD"
+                },
+                {
+                  "name": "Premium",
+                  "value": "0.00"
+                },
+                {
+                  "name": "Cover Limit Type",
+                  "value": "Upto SI"
+                },
+                {
+                  "name": "Cover Premium in Base Currency",
+                  "value": "0.00"
+                },
+                {
+                  "name": "Plan Code",
+                  "value": "Gold"
+                },
+                {
+                  "name": "Cover Premium",
+                  "value": "0.00"
+                },
+                {
+                  "name": "Mandatory/Optional",
+                  "value": "Mandatory"
+                },
+                {
+                  "name": "Medical Cover Groups",
+                  "value": "Standard"
+                },
+                {
+                  "name": "Cover Description",
+                  "value": "Miscarriage due to Accident"
+                },
+                {
+                  "name": "Cover Premium in Transaction Currency",
+                  "value": "0.00"
+                }
+              ]
+            },
+            {
+              "cover_code": "MTAT",
+              "cover_expiry_date": "08/09/2025",
+              "cover_name": "Modern Treatment Methods And Advancement In Technologies",
+              "cover_premium": "0.0",
+              "cover_premium_before_tax": "",
+              "cover_start_date": "09/09/2024",
+              "mandatory_optional": "Y",
+              "policy_Risk_Cover_Id": "",
+              "coverProperty": [
+                {
+                  "name": "Cover Code",
+                  "value": "MTAT"
+                },
+                {
+                  "name": "Premium",
+                  "value": "0.00"
+                },
+                {
+                  "name": "Cover Limit Type",
+                  "value": "Sub limits"
+                },
+                {
+                  "name": "Cover Premium in Base Currency",
+                  "value": "0.00"
+                },
+                {
+                  "name": "Plan Code",
+                  "value": "Gold"
+                },
+                {
+                  "name": "Cover Premium",
+                  "value": "0.00"
+                },
+                {
+                  "name": "Mandatory/Optional",
+                  "value": "Mandatory"
+                },
+                {
+                  "name": "Medical Cover Groups",
+                  "value": "Standard"
+                },
+                {
+                  "name": "Cover Description",
+                  "value": "Modern Treatment Methods And Advancement In Technologies"
+                },
+                {
+                  "name": "Cover Premium in Transaction Currency",
+                  "value": "0.00"
+                }
+              ]
+            },
+            {
+              "cover_code": "NBBC",
+              "cover_expiry_date": "08/09/2025",
+              "cover_name": "New Born Baby Cover",
+              "cover_premium": "0.0",
+              "cover_premium_before_tax": "",
+              "cover_start_date": "09/09/2024",
+              "mandatory_optional": "Y",
+              "policy_Risk_Cover_Id": "",
+              "coverProperty": [
+                {
+                  "name": "Cover Code",
+                  "value": "NBBC"
+                },
+                {
+                  "name": "Premium",
+                  "value": "0.00"
+                },
+                {
+                  "name": "Cover Limit Percentage",
+                  "value": "10"
+                },
+                {
+                  "name": "Cover Limit Type",
+                  "value": "Fixed"
+                },
+                {
+                  "name": "Cover Limit Fixed Value",
+                  "value": "100000.00"
+                },
+                {
+                  "name": "Cover Premium in Base Currency",
+                  "value": "0.00"
+                },
+                {
+                  "name": "Plan Code",
+                  "value": "Gold"
+                },
+                {
+                  "name": "Cover Premium",
+                  "value": "0.00"
+                },
+                {
+                  "name": "Mandatory/Optional",
+                  "value": "Mandatory"
+                },
+                {
+                  "name": "Medical Cover Groups",
+                  "value": "Standard"
+                },
+                {
+                  "name": "Cover Description",
+                  "value": "New Born Baby Cover"
+                },
+                {
+                  "name": "Cover Premium in Transaction Currency",
+                  "value": "0.00"
+                }
+              ]
+            },
+            {
+              "cover_code": "ODEC",
+              "cover_expiry_date": "08/09/2025",
+              "cover_name": "Cataract Sum Limit",
+              "cover_premium": "0.0",
+              "cover_premium_before_tax": "",
+              "cover_start_date": "09/09/2024",
+              "mandatory_optional": "Y",
+              "policy_Risk_Cover_Id": "",
+              "coverProperty": [
+                {
+                  "name": "Cover Code",
+                  "value": "ODEC"
+                },
+                {
+                  "name": "Premium",
+                  "value": "0.00"
+                },
+                {
+                  "name": "Cover Limit Type",
+                  "value": "Fixed"
+                },
+                {
+                  "name": "Cover Premium in Base Currency",
+                  "value": "0.00"
+                },
+                {
+                  "name": "Plan Code",
+                  "value": "Gold"
+                },
+                {
+                  "name": "Cover Premium",
+                  "value": "0.00"
+                },
+                {
+                  "name": "Mandatory/Optional",
+                  "value": "Mandatory"
+                },
+                {
+                  "name": "Medical Cover Groups",
+                  "value": "Standard"
+                },
+                {
+                  "name": "Cover Description",
+                  "value": "Cataract Sum Limit"
+                },
+                {
+                  "name": "Cover Premium in Transaction Currency",
+                  "value": "0.00"
+                }
+              ]
+            },
+            {
+              "cover_code": "POHM",
+              "cover_expiry_date": "08/09/2025",
+              "cover_name": "Post Hospitalization",
+              "cover_premium": "0.0",
+              "cover_premium_before_tax": "",
+              "cover_start_date": "09/09/2024",
+              "mandatory_optional": "Y",
+              "policy_Risk_Cover_Id": "",
+              "coverProperty": [
+                {
+                  "name": "Cover Code",
+                  "value": "POHM"
+                },
+                {
+                  "name": "Premium",
+                  "value": "0.00"
+                },
+                {
+                  "name": "Cover Limit Type",
+                  "value": "Upto SI"
+                },
+                {
+                  "name": "Cover Premium in Base Currency",
+                  "value": "0.00"
+                },
+                {
+                  "name": "Plan Code",
+                  "value": "Gold"
+                },
+                {
+                  "name": "Cover Premium",
+                  "value": "0.00"
+                },
+                {
+                  "name": "Mandatory/Optional",
+                  "value": "Mandatory"
+                },
+                {
+                  "name": "Medical Cover Groups",
+                  "value": "Standard"
+                },
+                {
+                  "name": "Cover Description",
+                  "value": "Post Hospitalization"
+                },
+                {
+                  "name": "Cover Premium in Transaction Currency",
+                  "value": "0.00"
+                },
+                {
+                  "name": "Mutually Inclusive Covers",
+                  "value": "Y"
+                }
+              ]
+            },
+            {
+              "cover_code": "PRHM",
+              "cover_expiry_date": "08/09/2025",
+              "cover_name": "Pre Hospitlaization",
+              "cover_premium": "0.0",
+              "cover_premium_before_tax": "",
+              "cover_start_date": "09/09/2024",
+              "mandatory_optional": "Y",
+              "policy_Risk_Cover_Id": "",
+              "coverProperty": [
+                {
+                  "name": "Cover Code",
+                  "value": "PRHM"
+                },
+                {
+                  "name": "Premium",
+                  "value": "0.00"
+                },
+                {
+                  "name": "Cover Limit Type",
+                  "value": "Upto SI"
+                },
+                {
+                  "name": "Cover Premium in Base Currency",
+                  "value": "0.00"
+                },
+                {
+                  "name": "Plan Code",
+                  "value": "Gold"
+                },
+                {
+                  "name": "Cover Premium",
+                  "value": "0.00"
+                },
+                {
+                  "name": "Mandatory/Optional",
+                  "value": "Mandatory"
+                },
+                {
+                  "name": "Medical Cover Groups",
+                  "value": "Standard"
+                },
+                {
+                  "name": "Cover Description",
+                  "value": "Pre Hospitlaization"
+                },
+                {
+                  "name": "Cover Premium in Transaction Currency",
+                  "value": "0.00"
+                },
+                {
+                  "name": "Mutually Inclusive Covers",
+                  "value": "Y"
+                }
+              ]
+            },
+            {
+              "cover_code": "RAPM",
+              "cover_expiry_date": "08/09/2025",
+              "cover_name": "Rehabilitation And Pain Management",
+              "cover_premium": "0.0",
+              "cover_premium_before_tax": "",
+              "cover_start_date": "09/09/2024",
+              "mandatory_optional": "Y",
+              "policy_Risk_Cover_Id": "",
+              "coverProperty": [
+                {
+                  "name": "Cover Code",
+                  "value": "RAPM"
+                },
+                {
+                  "name": "Premium",
+                  "value": "0.00"
+                },
+                {
+                  "name": "Cover Limit Percentage",
+                  "value": "20"
+                },
+                {
+                  "name": "Cover Limit Type",
+                  "value": "Upto SI"
+                },
+                {
+                  "name": "Cover Premium in Base Currency",
+                  "value": "0.00"
+                },
+                {
+                  "name": "Plan Code",
+                  "value": "Gold"
+                },
+                {
+                  "name": "Cover Premium",
+                  "value": "0.00"
+                },
+                {
+                  "name": "Mandatory/Optional",
+                  "value": "Mandatory"
+                },
+                {
+                  "name": "Medical Cover Groups",
+                  "value": "Standard"
+                },
+                {
+                  "name": "Cover Description",
+                  "value": "Rehabilitation And Pain Management"
+                },
+                {
+                  "name": "Cover Premium in Transaction Currency",
+                  "value": "0.00"
+                }
+              ]
+            },
+            {
+              "cover_code": "RECH",
+              "cover_expiry_date": "08/09/2025",
+              "cover_name": "Recharge",
+              "cover_premium": "0.0",
+              "cover_premium_before_tax": "",
+              "cover_start_date": "09/09/2024",
+              "mandatory_optional": "Y",
+              "policy_Risk_Cover_Id": "",
+              "coverProperty": [
+                {
+                  "name": "Cover Code",
+                  "value": "RECH"
+                },
+                {
+                  "name": "Premium",
+                  "value": "0.00"
+                },
+                {
+                  "name": "Cover Limit Type",
+                  "value": "Fixed"
+                },
+                {
+                  "name": "Cover Premium in Base Currency",
+                  "value": "0.00"
+                },
+                {
+                  "name": "Plan Code",
+                  "value": "Gold"
+                },
+                {
+                  "name": "Cover Premium",
+                  "value": "0.00"
+                },
+                {
+                  "name": "Mandatory/Optional",
+                  "value": "Mandatory"
+                },
+                {
+                  "name": "Medical Cover Groups",
+                  "value": "Standard"
+                },
+                {
+                  "name": "Cover Description",
+                  "value": "Recharge"
+                },
+                {
+                  "name": "Cover Premium in Transaction Currency",
+                  "value": "0.00"
+                }
+              ]
+            },
+            {
+              "cover_code": "RLOAD",
+              "cover_expiry_date": "08/09/2025",
+              "cover_name": "Auto Restoration",
+              "cover_premium": "0.0",
+              "cover_premium_before_tax": "",
+              "cover_start_date": "09/09/2024",
+              "mandatory_optional": "Y",
+              "policy_Risk_Cover_Id": "",
+              "coverProperty": [
+                {
+                  "name": "Cover Code",
+                  "value": "RLOAD"
+                },
+                {
+                  "name": "Premium",
+                  "value": "0.00"
+                },
+                {
+                  "name": "Cover Limit Percentage",
+                  "value": "1"
+                },
+                {
+                  "name": "Cover Limit Type",
+                  "value": "Upto SI"
+                },
+                {
+                  "name": "Cover Premium in Base Currency",
+                  "value": "0.00"
+                },
+                {
+                  "name": "Plan Code",
+                  "value": "Gold"
+                },
+                {
+                  "name": "Cover Premium",
+                  "value": "0.00"
+                },
+                {
+                  "name": "Mandatory/Optional",
+                  "value": "Mandatory"
+                },
+                {
+                  "name": "Medical Cover Groups",
+                  "value": "Standard"
+                },
+                {
+                  "name": "Cover Description",
+                  "value": "Auto Restoration"
+                },
+                {
+                  "name": "Cover Premium in Transaction Currency",
+                  "value": "0.00"
+                }
+              ]
+            },
+            {
+              "cover_code": "RMEX",
+              "cover_expiry_date": "08/09/2025",
+              "cover_name": "Repatriation Of Mortal Remains",
+              "cover_premium": "0.0",
+              "cover_premium_before_tax": "",
+              "cover_start_date": "09/09/2024",
+              "mandatory_optional": "Y",
+              "policy_Risk_Cover_Id": "",
+              "coverProperty": [
+                {
+                  "name": "Cover Code",
+                  "value": "RMEX"
+                },
+                {
+                  "name": "Premium",
+                  "value": "0.00"
+                },
+                {
+                  "name": "Cover Limit Type",
+                  "value": "Fixed"
+                },
+                {
+                  "name": "Cover Limit Fixed Value",
+                  "value": "5000.00"
+                },
+                {
+                  "name": "Cover Premium in Base Currency",
+                  "value": "0.00"
+                },
+                {
+                  "name": "Plan Code",
+                  "value": "Gold"
+                },
+                {
+                  "name": "Cover Premium",
+                  "value": "0.00"
+                },
+                {
+                  "name": "Mandatory/Optional",
+                  "value": "Mandatory"
+                },
+                {
+                  "name": "Medical Cover Groups",
+                  "value": "Standard"
+                },
+                {
+                  "name": "Cover Description",
+                  "value": "Repatriation Of Mortal Remains"
+                },
+                {
+                  "name": "Cover Premium in Transaction Currency",
+                  "value": "0.00"
+                }
+              ]
+            },
+            {
+              "cover_code": "SAOD",
+              "cover_expiry_date": "08/09/2025",
+              "cover_name": "Surrogacy And Oocyte Donor Cover",
+              "cover_premium": "0.0",
+              "cover_premium_before_tax": "",
+              "cover_start_date": "09/09/2024",
+              "mandatory_optional": "Y",
+              "policy_Risk_Cover_Id": "",
+              "coverProperty": [
+                {
+                  "name": "Cover Code",
+                  "value": "SAOD"
+                },
+                {
+                  "name": "Premium",
+                  "value": "0.00"
+                },
+                {
+                  "name": "Cover Limit Type",
+                  "value": "Fixed"
+                },
+                {
+                  "name": "Cover Premium in Base Currency",
+                  "value": "0.00"
+                },
+                {
+                  "name": "Plan Code",
+                  "value": "Gold"
+                },
+                {
+                  "name": "Cover Premium",
+                  "value": "0.00"
+                },
+                {
+                  "name": "Mandatory/Optional",
+                  "value": "Mandatory"
+                },
+                {
+                  "name": "Medical Cover Groups",
+                  "value": "Standard"
+                },
+                {
+                  "name": "Cover Description",
+                  "value": "Surrogacy And Oocyte Donor Cover"
+                },
+                {
+                  "name": "Cover Premium in Transaction Currency",
+                  "value": "0.00"
+                }
+              ]
+            },
+            {
+              "cover_code": "SCOP",
+              "cover_expiry_date": "08/09/2025",
+              "cover_name": "Second Medical Opinion",
+              "cover_premium": "0.0",
+              "cover_premium_before_tax": "",
+              "cover_start_date": "09/09/2024",
+              "mandatory_optional": "Y",
+              "policy_Risk_Cover_Id": "",
+              "coverProperty": [
+                {
+                  "name": "Cover Code",
+                  "value": "SCOP"
+                },
+                {
+                  "name": "Premium",
+                  "value": "0.00"
+                },
+                {
+                  "name": "Cover Limit Type",
+                  "value": "Upto SI"
+                },
+                {
+                  "name": "Cover Premium in Base Currency",
+                  "value": "0.00"
+                },
+                {
+                  "name": "Plan Code",
+                  "value": "Gold"
+                },
+                {
+                  "name": "Cover Premium",
+                  "value": "0.00"
+                },
+                {
+                  "name": "Mandatory/Optional",
+                  "value": "Mandatory"
+                },
+                {
+                  "name": "Medical Cover Groups",
+                  "value": "Standard"
+                },
+                {
+                  "name": "Cover Description",
+                  "value": "Second Medical Opinion"
+                },
+                {
+                  "name": "Cover Premium in Transaction Currency",
+                  "value": "0.00"
+                }
+              ]
+            },
+            {
+              "cover_code": "SHAC",
+              "cover_expiry_date": "08/09/2025",
+              "cover_name": "Shared Accommodation",
+              "cover_premium": "0.0",
+              "cover_premium_before_tax": "",
+              "cover_start_date": "09/09/2024",
+              "mandatory_optional": "Y",
+              "policy_Risk_Cover_Id": "",
+              "coverProperty": [
+                {
+                  "name": "Cover Code",
+                  "value": "SHAC"
+                },
+                {
+                  "name": "Premium",
+                  "value": "0.00"
+                },
+                {
+                  "name": "Cover Limit Type",
+                  "value": "Fixed"
+                },
+                {
+                  "name": "Cover Premium in Base Currency",
+                  "value": "0.00"
+                },
+                {
+                  "name": "Plan Code",
+                  "value": "Gold"
+                },
+                {
+                  "name": "Cover Premium",
+                  "value": "0.00"
+                },
+                {
+                  "name": "Mandatory/Optional",
+                  "value": "Mandatory"
+                },
+                {
+                  "name": "Medical Cover Groups",
+                  "value": "Standard"
+                },
+                {
+                  "name": "Cover Description",
+                  "value": "Shared Accommodation"
+                },
+                {
+                  "name": "Cover Premium in Transaction Currency",
+                  "value": "0.00"
+                }
+              ]
+            },
+            {
+              "cover_code": "TVSP",
+              "cover_expiry_date": "08/09/2025",
+              "cover_name": "Treatment In Valuable Service Providers Network",
+              "cover_premium": "0.0",
+              "cover_premium_before_tax": "",
+              "cover_start_date": "09/09/2024",
+              "mandatory_optional": "Y",
+              "policy_Risk_Cover_Id": "",
+              "coverProperty": [
+                {
+                  "name": "Cover Code",
+                  "value": "TVSP"
+                },
+                {
+                  "name": "Premium",
+                  "value": "0.00"
+                },
+                {
+                  "name": "Cover Limit Percentage",
+                  "value": "1"
+                },
+                {
+                  "name": "Cover Limit Type",
+                  "value": "Fixed"
+                },
+                {
+                  "name": "Cover Limit Fixed Value",
+                  "value": "5000.00"
+                },
+                {
+                  "name": "Cover Premium in Base Currency",
+                  "value": "0.00"
+                },
+                {
+                  "name": "Plan Code",
+                  "value": "Gold"
+                },
+                {
+                  "name": "Cover Premium",
+                  "value": "0.00"
+                },
+                {
+                  "name": "Mandatory/Optional",
+                  "value": "Mandatory"
+                },
+                {
+                  "name": "Medical Cover Groups",
+                  "value": "Standard"
+                },
+                {
+                  "name": "Cover Description",
+                  "value": "Treatment In Valuable Service Providers Network"
+                },
+                {
+                  "name": "Cover Premium in Transaction Currency",
+                  "value": "0.00"
+                }
+              ]
+            }
+          ],
+          "member_status_history_details": [
+            {
+              "member_status": "Cancelled",
+              "member_substatus": " ",
+              "effective_date": "09/09/2024",
+              "user": "2222715",
+              "remarks": " "
+            },
+            {
+              "member_status": "Draft",
+              "member_substatus": "Draft",
+              "effective_date": "09/09/2024 12:09:30",
+              "user": "2222715",
+              "remarks": " "
+            }
+          ],
+          "iddetails": null,
+          "gradedSiDetails": []
+        }
+      ],
+      "nominee_details": null,
+      "endorsementDetails": null,
+      "registered_plan_name": "Gold",
+      "type_of_entity": null,
+      "multiply_rider_present": "N",
+      "renewable_flag": null,
+      "sponsored_flag": null,
+      "endorsement_shortfall": null,
+      "startKycUrl": null,
+      "coinsuranceFollowerCompany": null,
+      "name_of_Affiliate": null,
+      "standing_Instruction_Discount": null,
+      "online_Intermediary_Discount": null,
+      "direct_Purchase_Discount": null,
+      "early_Bird_Discount": null,
+      "additonal_premium": null
+    }
+  }

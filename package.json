@@ -4,16 +4,34 @@
   "description": "Node.js Web Server tutorial",
   "main": "server.js",
   "scripts": {
-    "start": "node server",
-    "dev": "nodemon server"
+    "dev": "nodemon --exec ts-node src/index.ts",
+    "start": "nodemon --exec ts-node src/index.ts",
+    "start:api": "nodemon --exec ts-node src/index.ts"
   },
   "author": "Dave Gray",
   "license": "ISC",
   "dependencies": {
+    "@types/body-parser": "^1.19.6",
+    "@types/compression": "^1.8.1",
+    "@types/cookie-parser": "^1.4.10",
+    "@types/cors": "^2.8.19",
+    "@types/express": "^5.0.5",
+    "body-parser": "^2.2.1",
+    "compression": "^1.8.1",
+    "cookie-parser": "^1.4.7",
+    "cors": "^2.8.5",
     "date-fns": "^2.23.0",
+    "dotenv": "^17.2.3",
+    "express": "^5.1.0",
+    "mongoose": "^9.0.0",
     "uuid": "^8.3.2"
   },
   "devDependencies": {
-    "nodemon": "^2.0.12"
+    "@types/lodash": "^4.17.21",
+    "@types/mongoose": "^5.11.96",
+    "lodash": "^4.17.21",
+    "nodemon": "^2.0.12",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.3"
   }
 }
